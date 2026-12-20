@@ -1,0 +1,10 @@
+Kontrol,Kayıt sayısı,Karar / yorum
+Appliances < 0 Wh (fiziksel olarak imkânsız),0.0,Yok; kontrol geçti
+Appliances = 0 Wh (baz yük varken beklenmez),0.0,Yok; en düşük değer 10 Wh
+Appliances > 1500 Wh/10 dk (> 9 kW ortalama güç),0.0,Yok; konut bağlantısı için olağandışı değer bulunmadı
+Appliances >= 500 Wh/10 dk (>= 3 kW; yüksek ama mümkün),301.0,Korundu: fırın/çamaşır gibi yüklerle uyumlu kısa pikler
+Appliances > Q3 + 3·IQR (250 Wh) istatistiksel aykırı,1531.0,Korundu: sağa çarpık tüketim dağılımının doğal kuyruğu
+Appliances 10 Wh'nin katı değil (sayaç çözünürlüğü),0.0,Tüm değerler 10 Wh adımlı: ölçüm çözünürlüğü 10 Wh
+lights < 0 Wh,0.0,Yok
+lights 10 Wh'nin katı değil,0.0,Tüm değerler 10 Wh adımlı
+lights = 0 Wh olan kayıt payı (%),77.3,Aydınlatmanın çoğu zaman kapalı olduğu dönemler; hata değil

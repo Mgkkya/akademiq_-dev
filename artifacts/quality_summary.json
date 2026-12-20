@@ -1,0 +1,64 @@
+{
+  "file": {
+    "path": "data/raw/energydata_complete.csv",
+    "size_bytes": 11979363,
+    "sha256": "2820bf712ad0275cb18b85a05250926100d8e65ebb9f4d2d016ca91ea152a25d"
+  },
+  "n_rows": 19735,
+  "n_cols": 29,
+  "columns_match_contract": true,
+  "date_min": "2016-01-11T17:00:00",
+  "date_max": "2016-05-27T18:00:00",
+  "n_duplicate_timestamps": 0,
+  "n_duplicate_rows": 0,
+  "n_irregular_intervals": 0,
+  "expected_timestamps": 19735,
+  "missing_timestamps": 0,
+  "missing_cells_total": 0,
+  "days_with_missing_cells": 0,
+  "dst_day_count": 144,
+  "appliances_min_wh": 10.0,
+  "appliances_max_wh": 1080.0,
+  "rh6_low_count": 1949,
+  "rh6_eq1_count": 1452,
+  "rh6_low_days": 41,
+  "rh6_low_first": "2016-04-07T17:20:00",
+  "rh6_low_last": "2016-05-27T18:00:00",
+  "rh_out_min": 24.0,
+  "t6_t_out_corr": 0.9747866900664534,
+  "dewpoint_violations": 0,
+  "rv_identical": true,
+  "weather_interpolation": {
+    "T_out": {
+      "saat_ici_ikinci_fark_sifir_payi": 1.0,
+      "saat_basi_kirilma_payi": 0.9190997566909975
+    },
+    "Press_mm_hg": {
+      "saat_ici_ikinci_fark_sifir_payi": 1.0,
+      "saat_basi_kirilma_payi": 0.8275547445255474
+    },
+    "RH_out": {
+      "saat_ici_ikinci_fark_sifir_payi": 1.0,
+      "saat_basi_kirilma_payi": 0.892639902676399
+    },
+    "Windspeed": {
+      "saat_ici_ikinci_fark_sifir_payi": 1.0,
+      "saat_basi_kirilma_payi": 0.6940389294403893
+    },
+    "Visibility": {
+      "saat_ici_ikinci_fark_sifir_payi": 1.0,
+      "saat_basi_kirilma_payi": 0.6681873479318735
+    },
+    "Tdewpoint": {
+      "saat_ici_ikinci_fark_sifir_payi": 1.0,
+      "saat_basi_kirilma_payi": 0.9297445255474452
+    }
+  },
+  "n_calendar_days": 138,
+  "n_valid_days": 136,
+  "n_invalid_days": 2,
+  "valid_first_day": "2016-01-12T00:00:00",
+  "valid_last_day": "2016-05-26T00:00:00",
+  "wh_to_kwh_check": true,
+  "raw_valid_energy_wh": 1907410.0
+}

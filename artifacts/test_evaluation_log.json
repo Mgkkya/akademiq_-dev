@@ -1,0 +1,32 @@
+{
+  "evaluated_utc": "2026-12-18T13:13:53.800828Z",
+  "selection_created_utc": "2026-12-18T13:13:53.172282Z",
+  "selection_sha256": "901f1585e8dddcf357a26b014c7dffc15c7f73bfe377cda8a4918d11b6e05661",
+  "experiments_sha256": "3dd31c50739487dd738887dc2db48d5e8be0b014ca635629dfcf2fad5eb97873",
+  "test_start": "2016-05-07T00:00:00",
+  "test_end": "2016-05-26T00:00:00",
+  "n_test": 20,
+  "models_evaluated": [
+    "E01",
+    "E02",
+    "E03",
+    "E04",
+    "E05",
+    "E06",
+    "E07",
+    "E09",
+    "E10",
+    "E11",
+    "E12",
+    "E13",
+    "E14",
+    "E15",
+    "E16",
+    "E18",
+    "E19",
+    "E20",
+    "E21"
+  ],
+  "selected_exp_id": "E04",
+  "note": "Test seti, seçim dosyası yazıldıktan sonra tek bir değerlendirme adımında kullanıldı; modeller yeniden eğitilmedi, test sonuçları hiçbir seçime geri beslenmedi."
+}

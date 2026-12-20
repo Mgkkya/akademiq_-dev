@@ -1,0 +1,5 @@
+Senaryo,Gün sayısı,Ortalama (kWh),Medyan (kWh),Min (kWh),Std (kWh)
+Seçilen: kısmi günleri dışla,136,14.025073529411763,13.254999999999999,5.4,4.367499665470704
+Kısmi toplamları olduğu gibi kullan,138,13.97108695652174,13.254999999999999,5.4,4.393151220026282
+Kısmi günleri 0 ile doldur (yanlış),138,13.821811594202897,13.165,0.0,4.650434440973402
+Kapsama oranıyla ölçekle,138,14.106677968355271,13.35,5.4,4.387793368092657

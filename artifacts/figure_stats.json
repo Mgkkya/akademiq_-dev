@@ -1,0 +1,476 @@
+{
+  "coverage": {
+    "file": "figures/01_olcum_kapsamasi.png",
+    "n_valid": 136,
+    "n_invalid": 2,
+    "invalid": [
+      {
+        "date": "2016-01-11",
+        "n": 42,
+        "coverage": 0.2916666666666667
+      },
+      {
+        "date": "2016-05-27",
+        "n": 109,
+        "coverage": 0.7569444444444444
+      }
+    ],
+    "n_full_coverage": 136
+  },
+  "timeseries": {
+    "file": "figures/02_gunluk_zaman_serisi.png",
+    "max_date": "2016-04-04",
+    "max": 27.15,
+    "min_date": "2016-01-28",
+    "min": 5.4,
+    "mean": 14.025073529411763,
+    "std": 4.367499665470704,
+    "cv_pct": 31.140654316796905,
+    "monthly_mean": {
+      "Ocak": 13.888499999999999,
+      "Şubat": 14.536206896551725,
+      "Mart": 13.961290322580645,
+      "Nisan": 14.24,
+      "Mayıs": 13.388076923076925
+    },
+    "holidays": [
+      [
+        "2016-03-27",
+        "Paskalya"
+      ],
+      [
+        "2016-03-28",
+        "Paskalya Pazartesisi"
+      ],
+      [
+        "2016-05-01",
+        "1 Mayıs Emek Günü"
+      ],
+      [
+        "2016-05-05",
+        "Göğe Yükseliş Günü"
+      ],
+      [
+        "2016-05-15",
+        "Pentekost"
+      ],
+      [
+        "2016-05-16",
+        "Pentekost Pazartesisi"
+      ]
+    ]
+  },
+  "distribution": {
+    "file": "figures/03_hedef_dagilimi.png",
+    "n": 136,
+    "q1": 10.8175,
+    "median": 13.254999999999999,
+    "q3": 16.0825,
+    "iqr": 5.264999999999999,
+    "lo_fence": 2.9200000000000026,
+    "hi_fence": 23.979999999999997,
+    "mean": 14.025073529411763,
+    "std": 4.367499665470704,
+    "min": 5.4,
+    "max": 27.15,
+    "skew": 0.8407376663377955,
+    "outliers": [
+      [
+        "2016-04-04",
+        "Pazartesi",
+        27.15
+      ],
+      [
+        "2016-03-25",
+        "Cuma",
+        25.98
+      ],
+      [
+        "2016-04-22",
+        "Cuma",
+        24.57
+      ],
+      [
+        "2016-05-13",
+        "Cuma",
+        24.28
+      ]
+    ]
+  },
+  "weekday": {
+    "file": "figures/04_haftanin_gunleri.png",
+    "means": {
+      "Pazartesi": 15.993157894736843,
+      "Salı": 12.545999999999998,
+      "Çarşamba": 12.95,
+      "Perşembe": 13.022499999999999,
+      "Cuma": 14.883684210526317,
+      "Cumartesi": 15.299473684210524,
+      "Pazar": 13.667894736842106
+    },
+    "medians": {
+      "Pazartesi": 13.53,
+      "Salı": 11.605,
+      "Çarşamba": 12.375,
+      "Perşembe": 12.225,
+      "Cuma": 14.51,
+      "Cumartesi": 14.51,
+      "Pazar": 12.92
+    },
+    "weekday_mean": 13.847244897959184,
+    "weekend_mean": 14.483684210526315,
+    "weekday_median": 12.504999999999999,
+    "weekend_median": 14.27,
+    "n_weekday": 98,
+    "n_weekend": 38,
+    "perm_p": 0.45015498450154984,
+    "max_day": "Pazartesi",
+    "min_day": "Salı"
+  },
+  "weather": {
+    "file": "figures/05_hava_tuketim_iliskisi.png",
+    "t_out_mean_lag0": {
+      "spearman": -0.09334295443355893,
+      "pearson": -0.009796043662881051,
+      "n": 136,
+      "slope": -0.009320637952587094
+    },
+    "t_out_mean_lag1": {
+      "spearman": -0.0675669908244621,
+      "pearson": 0.013891139168460019,
+      "n": 135,
+      "slope": 0.01334552592055667
+    },
+    "lights_kwh_lag0": {
+      "spearman": 0.32867323340192445,
+      "pearson": 0.28504990398379454,
+      "n": 136,
+      "slope": 2.736502078765182
+    },
+    "lights_kwh_lag1": {
+      "spearman": 0.06936776476811551,
+      "pearson": 0.05864430898647956,
+      "n": 135,
+      "slope": 0.5627630302570619
+    },
+    "hdd_lag0": {
+      "spearman": 0.09330064794916394,
+      "n": 136
+    },
+    "moisture_excess_mean_lag0": {
+      "spearman": 0.1644848265121839,
+      "n": 136
+    },
+    "rh_out_mean_lag0": {
+      "spearman": 0.07005901464234415,
+      "n": 136
+    },
+    "press_mean_lag0": {
+      "spearman": -0.1365494802242543,
+      "n": 136
+    }
+  },
+  "heatmap": {
+    "file": "figures/06_saatlik_profil_isi_haritasi.png",
+    "peak_day": "Perşembe",
+    "peak_hour": 18,
+    "peak_kw": 1.3135000000000001,
+    "night_base_kw": 0.3032230392156863,
+    "evening_peak_hour": 18,
+    "evening_peak_kw": 1.141029411764706,
+    "morning_peak_kw": 0.7909558823529411,
+    "morning_peak_hour": 11,
+    "share_17_20": 0.26609905578769116
+  },
+  "acf": {
+    "file": "figures/07_otokorelasyon.png",
+    "acf": {
+      "1": 0.10133923225194814,
+      "2": -0.11088762478928824,
+      "3": -0.15392551610735186,
+      "4": -0.13451195286404197,
+      "5": -0.1286998010734466,
+      "6": -0.06317864313869176,
+      "7": 0.12499319712450013,
+      "8": 0.02351967897663735,
+      "9": 0.03469477389196103,
+      "10": 0.060220671403395314,
+      "11": 0.01694930259383501,
+      "12": -0.14745871434112967,
+      "13": -0.1141211717227069,
+      "14": 0.0674519859367161,
+      "15": -0.02055758159011433,
+      "16": -0.0013186131020491432,
+      "17": -0.1227909766039116,
+      "18": -0.017410984047490634,
+      "19": -0.018177989411225278,
+      "20": 0.0034340210705941033,
+      "21": 0.14570239813981953
+    },
+    "band": 0.16806861343965865,
+    "n": 136,
+    "lag1_r": 0.10133923225194816,
+    "lag1_r2": 0.01026963999341429,
+    "neg_lags_2_6": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "min_acf_2_6": -0.15392551610735186,
+    "n_significant": 0
+  },
+  "ranges": {
+    "file": "figures/08_sicaklik_nem_araliklari.png",
+    "rh6_low": 1949,
+    "indoor_t_min": 14.89,
+    "indoor_t_max": 29.8566666666667,
+    "indoor_rh_min": 20.463333333333296,
+    "indoor_rh_max": 96.3216666666667,
+    "t_out_min": -5.0,
+    "t_out_max": 26.1,
+    "rh5_max": 96.3216666666667
+  },
+  "correlations": {
+    "file": "figures/09_ozellik_korelasyonlari_egitim.png",
+    "n_train": 88,
+    "threshold": 0.21013405682820777,
+    "n_significant": 1,
+    "significant": [
+      [
+        "prev_press_mean",
+        -0.23593848375807103
+      ]
+    ],
+    "top": [
+      [
+        "prev_press_mean",
+        -0.23593848375807103
+      ],
+      [
+        "prev_windspeed_mean",
+        0.16288827738187597
+      ],
+      [
+        "roll7_mean",
+        -0.12480297279923917
+      ],
+      [
+        "prev_t_in_max",
+        0.11083666847289843
+      ],
+      [
+        "prev_rh_out_std",
+        -0.10555328076464872
+      ],
+      [
+        "prev_t_in_min",
+        0.07851114134459064
+      ]
+    ]
+  },
+  "model_comparison": {
+    "file": "figures/10_model_karsilastirma_gelistirme.png",
+    "ranking": [
+      [
+        "E04",
+        "Ridge · F1",
+        3.3155595174084227
+      ],
+      [
+        "E09",
+        "ElasticNet · F1",
+        3.3543626393557187
+      ],
+      [
+        "E05",
+        "Ridge · F2",
+        3.395405558252812
+      ],
+      [
+        "E10",
+        "ElasticNet · F2",
+        3.410373400115041
+      ],
+      [
+        "E08",
+        "Ridge · S (senaryo)",
+        3.425378221714048
+      ],
+      [
+        "E06",
+        "Ridge · F3",
+        3.48128998197254
+      ],
+      [
+        "E11",
+        "ElasticNet · F3",
+        3.497084116797989
+      ],
+      [
+        "E07",
+        "Ridge · F4",
+        3.500555886723088
+      ],
+      [
+        "E13",
+        "RandomForest · F1",
+        3.503472118852189
+      ],
+      [
+        "E18",
+        "HistGradientBoosting · F1",
+        3.5074570318001608
+      ],
+      [
+        "E12",
+        "ElasticNet · F4",
+        3.514489420063736
+      ],
+      [
+        "E14",
+        "RandomForest · F2",
+        3.528427746826338
+      ],
+      [
+        "E15",
+        "RandomForest · F3",
+        3.663249602587321
+      ],
+      [
+        "E17",
+        "RandomForest · S (senaryo)",
+        3.667879826836008
+      ],
+      [
+        "E16",
+        "RandomForest · F4",
+        3.679747760275853
+      ],
+      [
+        "E19",
+        "HistGradientBoosting · F2",
+        3.732168738697159
+      ],
+      [
+        "E03",
+        "MA7 (7 gün ort.)",
+        3.7584309133489455
+      ],
+      [
+        "E20",
+        "HistGradientBoosting · F3",
+        3.964609903847088
+      ],
+      [
+        "E21",
+        "HistGradientBoosting · F4",
+        3.981781607201187
+      ],
+      [
+        "E02",
+        "Naive lag_7",
+        4.136229508196722
+      ],
+      [
+        "E01",
+        "Naive lag_1",
+        4.57
+      ]
+    ]
+  },
+  "actual_vs_pred": {
+    "file": "figures/11_gercek_vs_tahmin_test.png",
+    "r": 0.24753602504054473,
+    "pred_min": 13.076322969739486,
+    "pred_max": 15.50564248009843,
+    "actual_min": 9.32,
+    "actual_max": 24.28,
+    "pred_std": 0.790595019798841,
+    "actual_std": 4.473812544598905
+  },
+  "error_time": {
+    "file": "figures/12_zaman_icinde_hata_test.png",
+    "n_over": 13,
+    "n_under": 7,
+    "n_outside_pi": 8
+  },
+  "error_dist": {
+    "file": "figures/13_hata_dagilimi_test.png",
+    "test_mean": 0.6715836878103567,
+    "test_std": 4.3461456764854685,
+    "test_skew": -1.1628595811860496,
+    "dev_mean": -0.2815046716836662,
+    "dev_std": 4.428846928664168,
+    "dev_skew": -1.0941357388114248,
+    "test_median": 1.4998830277517774,
+    "dev_min": -12.688724671655628,
+    "dev_max": 7.3543859059103545
+  },
+  "groups": {
+    "file": "figures/14_yuksek_dusuk_gun_hatalari.png"
+  },
+  "case_profiles": {
+    "file": "figures/16_vaka_gunleri_profil.png"
+  },
+  "feature_effect": {
+    "file": "figures/15_ozellik_etkisi.png",
+    "perm_top": [
+      [
+        "roll7_mean",
+        0.097313637446025
+      ],
+      [
+        "lag_1",
+        0.0815898673035279
+      ],
+      [
+        "roll7_std",
+        0.0366356581413146
+      ],
+      [
+        "roll3_mean",
+        0.0309989283151994
+      ],
+      [
+        "lag_7",
+        0.0293683721368133
+      ]
+    ],
+    "coef_top": [
+      [
+        "roll7_mean",
+        -0.7047954903482574
+      ],
+      [
+        "lag_7",
+        0.4230599028524582
+      ],
+      [
+        "lag_1",
+        0.3872296023351566
+      ],
+      [
+        "roll3_mean",
+        -0.2825898258426839
+      ],
+      [
+        "roll3_std",
+        0.2640304952528808
+      ],
+      [
+        "roll7_max",
+        -0.2246655416103923
+      ],
+      [
+        "roll7_std",
+        0.2191096143758119
+      ],
+      [
+        "roll3_max",
+        -0.1022526804388285
+      ]
+    ]
+  }
+}

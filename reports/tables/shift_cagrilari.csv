@@ -1,0 +1,10 @@
+Dosya,Satır,Çağrı,Argüman,Durum
+features.py,193,y.shift(1),1,GEÇTİ
+features.py,195,y.shift(7),7,GEÇTİ
+features.py,203,daily[list(dict.fromkeys(prev_map.values()))].shift(1),1,GEÇTİ
+features.py,209,valid_f.shift(1),1,GEÇTİ
+features.py,210,daily['coverage_ratio'].shift(1),1,GEÇTİ
+features.py,211,valid_f.shift(1),1,GEÇTİ
+plots.py,181,y.shift(1),1,GEÇTİ
+plots.py,339,full[col].shift(1),1,GEÇTİ
+plots.py,418,y.shift(1),1,GEÇTİ

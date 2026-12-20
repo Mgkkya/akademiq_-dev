@@ -1,0 +1,32 @@
+Özellik,Grup,Yeniden hesap. kontrol,Uyuşmazlık,Pertürbasyon kontrol,Değişen değer,Sonuç
+lag_1,Geçmiş tüketim,129,0,780,0,GEÇTİ
+lag_7,Geçmiş tüketim,129,0,780,0,GEÇTİ
+roll3_mean,Geçmiş tüketim,129,0,780,0,GEÇTİ
+roll3_std,Geçmiş tüketim,129,0,780,0,GEÇTİ
+roll3_max,Geçmiş tüketim,129,0,780,0,GEÇTİ
+roll7_mean,Geçmiş tüketim,129,0,780,0,GEÇTİ
+roll7_std,Geçmiş tüketim,129,0,780,0,GEÇTİ
+roll7_max,Geçmiş tüketim,129,0,780,0,GEÇTİ
+is_weekend,Takvim,129,0,780,0,GEÇTİ
+day_of_week,Takvim,129,0,780,0,GEÇTİ
+prev_t_out_mean,Hava (önceki gün),129,0,780,0,GEÇTİ
+prev_t_out_min,Hava (önceki gün),129,0,780,0,GEÇTİ
+prev_t_out_max,Hava (önceki gün),129,0,780,0,GEÇTİ
+prev_t_out_range,Hava (önceki gün),129,0,780,0,GEÇTİ
+prev_rh_out_mean,Hava (önceki gün),129,0,780,0,GEÇTİ
+prev_rh_out_std,Hava (önceki gün),129,0,780,0,GEÇTİ
+prev_windspeed_mean,Hava (önceki gün),129,0,780,0,GEÇTİ
+prev_press_mean,Hava (önceki gün),129,0,780,0,GEÇTİ
+prev_visibility_mean,Hava (önceki gün),129,0,780,0,GEÇTİ
+prev_tdewpoint_mean,Hava (önceki gün),129,0,780,0,GEÇTİ
+prev_hdd,Hava (önceki gün),129,0,780,0,GEÇTİ
+prev_t_in_mean,İç ortam (önceki gün),129,0,780,0,GEÇTİ
+prev_t_in_min,İç ortam (önceki gün),129,0,780,0,GEÇTİ
+prev_t_in_max,İç ortam (önceki gün),129,0,780,0,GEÇTİ
+prev_t_in_range,İç ortam (önceki gün),129,0,780,0,GEÇTİ
+prev_rh_in_mean,İç ortam (önceki gün),129,0,780,0,GEÇTİ
+prev_rh_in_std,İç ortam (önceki gün),129,0,780,0,GEÇTİ
+prev_t_in_out_diff,İç ortam (önceki gün),129,0,780,0,GEÇTİ
+prev_moisture_excess,İç ortam (önceki gün),129,0,780,0,GEÇTİ
+prev_lights_kwh,Operasyon (önceki gün),129,0,780,0,GEÇTİ
+is_holiday,Takvim,129,0,780,0,GEÇTİ

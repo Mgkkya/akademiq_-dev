@@ -1,0 +1,12 @@
+# Akıllı Ofis Enerji Tahmini — Python 3.10+
+# Uyumlu sürüm aralıkları. Raporu üreten birebir sürümler: requirements-lock.txt
+numpy>=1.26,<3
+pandas>=2.2,<4
+scikit-learn>=1.4,<2
+matplotlib>=3.8,<4
+joblib>=1.3
+holidays>=0.45
+# Notebook'u çalıştırmak ve VS Code Jupyter çekirdeği için
+nbformat>=5.9
+nbclient>=0.9
+ipykernel>=6.25

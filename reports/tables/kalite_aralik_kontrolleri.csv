@@ -1,0 +1,10 @@
+Değişken grubu,Kolonlar,Min,Max,Makul aralık,Aralık dışı,Not
+İç ortam sıcaklıkları (°C),"T1, T2, T3, T4, T5, T7, T8, T9",14.89,29.8566666666667,"[5, 40]",0,
+İç ortam bağıl nem (%),"RH_1, RH_2, RH_3, RH_4, RH_5, RH_7, RH_8, RH_9",20.4633333333333,96.3216666666667,"[0, 100]",0,Banyo (RH_5) duş kaynaklı yüksek nem pikleri içerir
+Dış sıcaklık - istasyon (°C),T_out,-5.0,26.1,"[-30, 45]",0,
+Dış sıcaklık - bina kuzey cephe (°C),T6,-6.065,28.29,"[-30, 45]",0,
+Dış bağıl nem - istasyon (%),RH_out,24.0,100.0,"[0, 100]",0,
+Dış bağıl nem - bina kuzey cephe (%),RH_6,1.0,99.9,"[5, 100]",1949,1.949 kayıt < %5 (şüpheli; istasyon RH_out min %24)
+Basınç (mm Hg),Press_mm_hg,729.3,772.3,"[675, 825]",0,
+Rüzgâr hızı (m/s),Windspeed,0.0,14.0,"[0, 60]",0,
+Görüş (km),Visibility,1.0,66.0,"[0, 100]",0,

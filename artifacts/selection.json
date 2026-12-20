@@ -1,0 +1,71 @@
+{
+  "created_utc": "2026-12-18T13:13:53.172282Z",
+  "rule": "Aday = (model ailesi x üretim özellik seti) için geliştirme MAE'si en düşük ayar. En düşük geliştirme MAE'sinin %2 yakınındaki adaylar arasından en basit aile (Ridge/ElasticNet < RandomForest < HGB), sonra en az özellik, sonra en düşük MAE seçilir.",
+  "selected_exp_id": "E04",
+  "selected_config_id": "ridge|F1_gecmis|{\"alpha\": 30.0}",
+  "selected_family": "ridge",
+  "selected_feature_set": "F1_gecmis",
+  "selected_params": {
+    "alpha": 30.0
+  },
+  "selected_label": "Ridge · F1: geçmiş tüketim",
+  "selected_dev_mae": 3.3155595174084227,
+  "best_candidate_dev_mae": 3.3155595174084227,
+  "best_candidate_exp_id": "E04",
+  "within_tolerance": [
+    "E04",
+    "E09"
+  ],
+  "naive_primary": "naive_lag7",
+  "best_simple_baseline": "ma7",
+  "baseline_dev_mae": {
+    "naive_lag1": 4.57,
+    "naive_lag7": 4.136229508196722,
+    "ma7": 3.7584309133489464
+  },
+  "ml_beats_best_baseline_dev": true,
+  "production_choice": "E04",
+  "high_threshold_kwh": 16.3975,
+  "low_threshold_kwh": 11.0925,
+  "train_target_min": 5.4,
+  "train_target_max": 27.15,
+  "train_target_q1": 11.0925,
+  "train_target_q3": 16.3975,
+  "pi_quantiles": [
+    0.1,
+    0.9
+  ],
+  "pi_residual_lo": -3.810630049963251,
+  "pi_residual_hi": 6.212953798479216,
+  "pi_dev_coverage": 0.8032786885245902,
+  "n_dev_oos_days": 61,
+  "data_used_max_date": "2016-05-06T00:00:00",
+  "test_start": "2016-05-07T00:00:00",
+  "test_rows_loaded_in_train_py": false,
+  "model_files": {
+    "E01": "artifacts/models/E01.joblib",
+    "E02": "artifacts/models/E02.joblib",
+    "E03": "artifacts/models/E03.joblib",
+    "E04": "artifacts/models/E04.joblib",
+    "E05": "artifacts/models/E05.joblib",
+    "E06": "artifacts/models/E06.joblib",
+    "E07": "artifacts/models/E07.joblib",
+    "E09": "artifacts/models/E09.joblib",
+    "E10": "artifacts/models/E10.joblib",
+    "E11": "artifacts/models/E11.joblib",
+    "E12": "artifacts/models/E12.joblib",
+    "E13": "artifacts/models/E13.joblib",
+    "E14": "artifacts/models/E14.joblib",
+    "E15": "artifacts/models/E15.joblib",
+    "E16": "artifacts/models/E16.joblib",
+    "E18": "artifacts/models/E18.joblib",
+    "E19": "artifacts/models/E19.joblib",
+    "E20": "artifacts/models/E20.joblib",
+    "E21": "artifacts/models/E21.joblib"
+  },
+  "search_seconds": 52.058179161000226,
+  "sklearn_version": "1.10.0",
+  "n_configs_evaluated": 134,
+  "experiments_sha256": "3dd31c50739487dd738887dc2db48d5e8be0b014ca635629dfcf2fad5eb97873",
+  "coef_source_exp_id": "E04"
+}

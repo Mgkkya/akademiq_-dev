@@ -1,0 +1,78 @@
+{
+  "period_total_error_pct": 4.908340491944874,
+  "weekly_totals": [
+    {
+      "week": "2016-05-09/2016-05-15",
+      "gercek": 96.42,
+      "tahmin": 104.12944144954692,
+      "hata_pct": 7.995687045786056
+    },
+    {
+      "week": "2016-05-16/2016-05-22",
+      "gercek": 94.31,
+      "tahmin": 98.39304288016025,
+      "hata_pct": 4.329384879822128
+    }
+  ],
+  "evaluated_utc": "2026-12-18T13:13:53.800828Z",
+  "selected_exp_id": "E04",
+  "naive_exp_id": "E02",
+  "ma7_exp_id": "E03",
+  "test_start": "2016-05-07T00:00:00",
+  "test_end": "2016-05-26T00:00:00",
+  "n_test": 20,
+  "selected_metrics": {
+    "mae": 3.409264118452149,
+    "rmse": 4.289004287582915,
+    "wape_pct": 24.916967794278452,
+    "bias": 0.6715836878103567,
+    "median_ae": 2.876577086738984,
+    "max_abs_error": 8.926965810358544,
+    "share_over_pct": 65.0,
+    "mean_actual": 13.6825
+  },
+  "impr_mae_vs_naive_pct": 9.424438935915287,
+  "impr_mae_vs_ma7_pct": -3.0144770645761603,
+  "impr_rmse_vs_naive_pct": 24.215891400270124,
+  "bootstrap_vs_naive": {
+    "observed": -0.3547358815478514,
+    "ci_low": -1.6615740274478306,
+    "ci_high": 1.074203867294141,
+    "share_model_better": 0.6808,
+    "n_boot": 5000,
+    "block": 7
+  },
+  "bootstrap_vs_ma7": {
+    "observed": 0.09976411845214805,
+    "ci_low": -0.8856407182640407,
+    "ci_high": 1.255951273028924,
+    "share_model_better": 0.46,
+    "n_boot": 5000,
+    "block": 7
+  },
+  "bootstrap_vs_lag1": {
+    "observed": -0.7917358815478517,
+    "ci_low": -1.8941197037913267,
+    "ci_high": 0.4416605286969491,
+    "share_model_better": 0.8896,
+    "n_boot": 5000,
+    "block": 7
+  },
+  "pi_coverage_test": 0.6,
+  "pi_mean_width": 10.023583848442465,
+  "pred_high": {
+    "n": 0,
+    "mae": null,
+    "bias": null
+  },
+  "err_autocorr_lag1": -0.08649697596777829,
+  "gate_counts": {
+    "YAYINLA": 20
+  },
+  "high_flag_days": 0,
+  "actual_high_days": 3,
+  "actual_low_days": 7,
+  "test_actual_mean": 13.6825,
+  "test_actual_min": 9.32,
+  "test_actual_max": 24.28
+}

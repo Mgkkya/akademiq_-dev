@@ -1,0 +1,19 @@
+Özellik,Grup,Kaynak kolonlar,Formül,Birim,Tahmin anında
+day_of_week,Takvim,date,hedef günün haftanın günü (0=Pzt ... 6=Paz); modelde one-hot,kategori,Evet: takvimden önceden bilinir
+is_weekend,Takvim,date,1[day_of_week >= 5],0/1,Evet: takvimden önceden bilinir
+is_holiday,Takvim,date,"1[hedef gün Belçika resmî tatili] (holidays paketi, ülke=BE)",0/1,Evet: takvimden önceden bilinir
+month / season,Takvim (yalnızca EDA),date,"ay numarası; mevsim = Kış (Ara-Şub), İlkbahar (Mar-May)",kategori,Evet: takvimden önceden bilinir; modele alınmadı (test ayı Mayıs eğitimde yok)
+lag_1,Geçmiş tüketim,Appliances,y(t-1); y(d) = Σ Appliances(d) / 1000,kWh,Evet: D günü 23:50 ölçümünden sonra bilinir
+lag_7,Geçmiş tüketim,Appliances,y(t-7) (geçen haftanın aynı günü),kWh,Evet: D günü 23:50 ölçümünden sonra bilinir
+roll3_mean / roll3_std / roll3_max,Geçmiş tüketim,Appliances,y(t-3..t-1) ortalama / std (ddof=1) / max,kWh,Evet: D günü 23:50 ölçümünden sonra bilinir
+roll7_mean / roll7_std / roll7_max,Geçmiş tüketim,Appliances,y(t-7..t-1) ortalama / std (ddof=1) / max,kWh,Evet: D günü 23:50 ölçümünden sonra bilinir
+prev_t_out_mean / _min / _max / _range,Hava (önceki gün),T_out,t-1 gününün T_out ortalama / min / max / (max-min),°C,Evet: D günü 23:50 ölçümünden sonra bilinir
+prev_rh_out_mean / prev_rh_out_std,Hava (önceki gün),RH_out,t-1 gününün dış nem ortalaması / standart sapması,%,Evet: D günü 23:50 ölçümünden sonra bilinir
+"prev_windspeed_mean, prev_press_mean, prev_visibility_mean, prev_tdewpoint_mean",Hava (önceki gün),"Windspeed, Press_mm_hg, Visibility, Tdewpoint",t-1 günü ortalamaları,"m/s, mm Hg, km, °C",Evet: D günü 23:50 ölçümünden sonra bilinir
+prev_hdd (türetilmiş),Hava (önceki gün),T_out,"Tm <= 15 °C ise 18 - Tm, değilse 0 (Eurostat ısıtma derece-gün); Tm = t-1 günü T_out ortalaması",°C·gün,Evet: D günü 23:50 ölçümünden sonra bilinir
+prev_t_in_mean / _min / _max / _range,İç ortam (önceki gün),"T1, T2, T3, T4, T5, T7, T8, T9",10 dk'lık iç ortam ortalaması (8 oda) -> t-1 günü ortalama / min / max / aralık,°C,Evet: D günü 23:50 ölçümünden sonra bilinir
+prev_rh_in_mean / prev_rh_in_std,İç ortam (önceki gün),"RH_1, RH_2, RH_3, RH_4, RH_5, RH_7, RH_8, RH_9",10 dk'lık iç nem ortalaması -> t-1 günü ortalama / std,%,Evet: D günü 23:50 ölçümünden sonra bilinir
+prev_t_in_out_diff (türetilmiş),İç ortam (önceki gün),"T1-T5, T7-T9, T_out",t_in_mean(t-1) - t_out_mean(t-1),°C,Evet: D günü 23:50 ölçümünden sonra bilinir
+prev_moisture_excess (türetilmiş),İç ortam (önceki gün),"T1-T5, T7-T9, RH_1-RH_5, RH_7-RH_9, T_out, RH_out","ortalama[AH_iç - AH_dış], AH = 216,7·(RH/100·6,112·e^(17,62T/(243,12+T)))/(273,15+T)",g/m³,Evet: D günü 23:50 ölçümünden sonra bilinir
+prev_lights_kwh,Operasyon (önceki gün),lights,Σ lights(t-1) / 1000,kWh,Evet: D günü 23:50 ölçümünden sonra bilinir
+tgt_* (9 değişken),Senaryo (üretimde yok),"T_out, RH_out, Windspeed, Press_mm_hg, Visibility, Tdewpoint",hedef gün t'nin gerçekleşen dış hava özetleri (mükemmel hava tahmini varsayımı),çeşitli,Hayır: hedef günün kendi ölçümü (yalnızca senaryo)

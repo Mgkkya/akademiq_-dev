@@ -1,0 +1,8 @@
+{
+  "python.terminal.activateEnvironment": true,
+  "jupyter.notebookFileRoot": "${fileDirname}",
+  "markdown.preview.breaks": false,
+  "files.exclude": {
+    "**/__pycache__": true
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "checked_utc": "2026-12-18T13:14:01.203680+00:00",
+  "results": [
+    {
+      "id": "V01",
+      "kontrol": "Zorunlu dosya yapısı mevcut",
+      "durum": "GEÇTİ",
+      "ayrinti": "Tüm zorunlu dosyalar mevcut"
+    },
+    {
+      "id": "V02",
+      "kontrol": "Gerçek kolonlar doğrulandı; sahte kolon yok",
+      "durum": "GEÇTİ",
+      "ayrinti": "29 kolon sözleşmeyle birebir; kullanılan 25 kaynak kolonun tamamı dosyada; SHA-256 eşleşti"
+    },
+    {
+      "id": "V03",
+      "kontrol": "Günlük tabloda >= 90 geçerli kayıt",
+      "durum": "GEÇTİ",
+      "ayrinti": "136 geçerli gün (2016-01-12 – 2016-05-26); takvim günü 138, dışlanan 2"
+    },
+    {
+      "id": "V04",
+      "kontrol": "Modelleme tablosunda >= 90 satır",
+      "durum": "GEÇTİ",
+      "ayrinti": "129 satır (2016-01-19 – 2016-05-26)"
+    },
+    {
+      "id": "V05",
+      "kontrol": "Wh -> kWh dönüşümü (daily_energy_kwh = ΣAppliances / 1000)",
+      "durum": "GEÇTİ",
+      "ayrinti": "136 günün tamamında kWh x 1000 = ham Wh toplamı; toplam 1.907,41 kWh"
+    },
+    {
+      "id": "V06",
+      "kontrol": "Eksik kapsamalı günler 0 ile doldurulmadı",
+      "durum": "GEÇTİ",
+      "ayrinti": "2 kısmi günün hedefi NaN (dışlandı); hedefte 0 değeri sayısı 0"
+    },
+    {
+      "id": "V07",
+      "kontrol": "Tarih aralıkları kronolojik ve çakışmıyor",
+      "durum": "GEÇTİ",
+      "ayrinti": "eğitim 2016-01-19 – 2016-04-15 (88 gün, %68,2) < doğrulama 2016-04-16 – 2016-05-06 (21 gün, %16,3) < test 2016-05-07 – 2016-05-26 (20 gün, %15,5); kesişim yok"
+    },
+    {
+      "id": "V08",
+      "kontrol": "Gecikmeli özelliklerde hedef sızıntısı yok",
+      "durum": "GEÇTİ",
+      "ayrinti": "31/31 üretim özelliği yeniden hesaplama ve 12 kesimli pertürbasyon testinden geçti; 9 shift çağrısının tamamı pozitif; senaryo (hedef gün) özellikleri 12/12 kesimde değişti (tahmin anında mevcut olmadıkları doğrulandı)"
+    },
+    {
+      "id": "V09",
+      "kontrol": "Ön işleme yalnızca eğitim döneminde (Pipeline içinde) fit edildi",
+      "durum": "GEÇTİ",
+      "ayrinti": "16 kayıtlı pipeline: imputer medyanları ve scaler ortalamaları eğitim istatistikleriyle eşleşiyor (maks. fark 0.0e+00); eğitim+doğrulama ortalamalarından farkı ≥ 0,181 (yani doğrulama/test verisi fit'e girmedi)"
+    },
+    {
+      "id": "V10",
+      "kontrol": "Final test yalnızca model seçimi bittikten sonra tek adımda kullanıldı",
+      "durum": "GEÇTİ",
+      "ayrinti": "seçim 2026-12-18 13:13:53 UTC < test 2026-12-18 13:13:53 UTC; test kaydındaki seçim özeti güncel seçimle aynı; seçimde kullanılan son tarih 2016-05-06 < test başlangıcı 2016-05-07"
+    },
+    {
+      "id": "V11",
+      "kontrol": "Hiperparametre araması yalnızca eğitim/doğrulama dönemiyle sınırlı",
+      "durum": "GEÇTİ",
+      "ayrinti": "134 ayar, her biri aynı 61 örneklem-dışı geliştirme gününde değerlendirildi; son değerlendirme günü 2016-05-06 ≤ doğrulama sonu 2016-05-06"
+    },
+    {
+      "id": "V12",
+      "kontrol": "Naive baseline, düzenlenmiş doğrusal model ve ağaç tabanlı model karşılaştırıldı",
+      "durum": "GEÇTİ",
+      "ayrinti": "Aileler: elasticnet, hist_gradient_boosting, ma7, naive_lag1, naive_lag7, random_forest, ridge"
+    },
+    {
+      "id": "V13",
+      "kontrol": "MAE, RMSE, WAPE, bias, baseline iyileşmesi, en kötü 5 hata, yüksek/düşük gün özeti",
+      "durum": "GEÇTİ",
+      "ayrinti": "test_metrikleri.csv, test_en_buyuk_5_hata.csv, test_grup_hatalari.csv mevcut ve eksiksiz"
+    },
+    {
+      "id": "V14",
+      "kontrol": "En az 6 EDA görseli + actual-vs-predicted, zaman içinde hata, hata dağılımı",
+      "durum": "GEÇTİ",
+      "ayrinti": "9 EDA görseli, 3/3 zorunlu model görseli; toplam 16 görsel"
+    },
+    {
+      "id": "V15",
+      "kontrol": "Yayın kapısı: eksik kapsama ve imkânsız değerde tahmin yayınlanmıyor",
+      "durum": "GEÇTİ",
+      "ayrinti": "temiz veri -> YAYINLA; önceki günden 40 ölçüm silinince -> YAYINLAMA; negatif sayaç değeri -> YAYINLAMA"
+    },
+    {
+      "id": "V16",
+      "kontrol": "Tatil göstergesi veri kaynağıyla uyumlu (Belçika 2016)",
+      "durum": "GEÇTİ",
+      "ayrinti": "Aralıktaki tatiller: 2016-03-27, 2016-03-28, 2016-05-01, 2016-05-05, 2016-05-15, 2016-05-16"
+    },
+    {
+      "id": "V17",
+      "kontrol": "Rapor 1-14 başlık sırasını izliyor",
+      "durum": "GEÇTİ",
+      "ayrinti": "14 ana başlık bulundu: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]"
+    },
+    {
+      "id": "V18",
+      "kontrol": "Lisans, atıf, DOI, kaynak adresi, indirme tarihi (18 Aralık 2026) ve dosya adı raporda",
+      "durum": "GEÇTİ",
+      "ayrinti": "Tümü bölüm 3'te mevcut"
+    },
+    {
+      "id": "V19",
+      "kontrol": "\"Otomatik ekipman kontrolü yoktur\" sınırı raporda",
+      "durum": "GEÇTİ",
+      "ayrinti": "İfade 3 kez geçiyor (bölüm 13'te var)"
+    },
+    {
+      "id": "V20",
+      "kontrol": "Agent geçiş planı (1 sayfayı geçmeyen) raporun sonunda",
+      "durum": "GEÇTİ",
+      "ayrinti": "368 kelime (sınır 450), tahmini 34 satır (sınır 46; A4/11 pt ≈ 1 sayfa), kapsanan konu 8/8, raporun son bölümü: evet"
+    },
+    {
+      "id": "V21",
+      "kontrol": "Her görselin altında bulgu ve operasyonel yorum var",
+      "durum": "GEÇTİ",
+      "ayrinti": "'Bulgu' ve 'Operasyonel anlam' içeren görsel 16/16"
+    },
+    {
+      "id": "V22",
+      "kontrol": "Raporda tüm tarih aralıkları, veri sözlüğü, deney tablosu, sürümler, talimat, nedensellik uyarısı",
+      "durum": "GEÇTİ",
+      "ayrinti": "Tümü mevcut"
+    },
+    {
+      "id": "V23",
+      "kontrol": "Notebook çalıştırılmış ve çıktılı",
+      "durum": "GEÇTİ",
+      "ayrinti": "10/10 kod hücresi çalıştırılmış; hata çıktısı 0"
+    }
+  ],
+  "q_daily_and_dates": true,
+  "q_report": true,
+  "n_fail": 0,
+  "n_warn": 0
+}
