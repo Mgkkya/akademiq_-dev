@@ -1,6 +1,6 @@
 # Akıllı Ofis Enerji Planlama ve Tüketim Tahmin Sistemi
 
-> Bu kopya, [AhmetSalihUmut/akilli_ofis_enerji_tahmini](https://github.com/AhmetSalihUmut/akilli_ofis_enerji_tahmini) projesinin şekil renkleri değiştirilmiş bir deneme sürümüdür.
+
 
 Ertesi günün toplam cihaz elektrik tüketimini (`daily_energy_kwh`, kWh/gün) tahmin eden, sonuçları teknik ve operasyonel
 açıdan açıklayan, uçtan uca yeniden üretilebilir bir veri bilimi projesi (AkademiQ ödevi).
